@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8dce6">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Софа, с 16-летием! Маленький праздник от твоих любимых людей.">
+  <title>Софа, тебе 16 ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <linearGradient id="skin" x2="1" y2=".4"><stop stop-color="#ffdc58"/><stop offset=".55" stop-color="#ffe77d"/><stop offset="1" stop-color="#eeb82f"/></linearGradient>
+    <linearGradient id="denim" x2="1" y2="1"><stop stop-color="#6d92b1"/><stop offset="1" stop-color="#325774"/></linearGradient>
+    <symbol id="minion" viewBox="0 0 160 220">
+      <ellipse cx="82" cy="210" rx="48" ry="7" fill="#000" opacity=".1"/>
+      <g stroke="#292524" stroke-width="3" stroke-linecap="round">
+        <path d="M56 178 53 201 37 204Q31 213 47 213H65L70 179M94 179 98 201 114 204Q122 213 107 213H89L85 179" fill="#27272b"/>
+        <path d="M40 104Q12 113 20 145M120 105Q147 112 139 142" fill="none" stroke="#ebbc37" stroke-width="13"/>
+        <path d="M19 140q-10-4-10 5 0 14 13 10l5-9M139 138q10-4 12 5 0 14-13 12l-4-10" fill="#27272b"/>
+        <rect x="37" y="23" width="88" height="166" rx="44" fill="url(#skin)" stroke="#cfa333" stroke-width="1"/>
+        <path d="m63 24-5-13m18 11-2-17m14 18 5-15" fill="none"/>
+        <path d="M37 125h88v22q0 43-44 43t-44-43Z" fill="url(#denim)" stroke="#325774" stroke-width="1"/>
+        <path d="m40 113 17 20m64-20-17 20" stroke="#416788" stroke-width="12"/>
+        <path d="M59 128h44v30q-22 20-44 0Z" fill="url(#denim)" stroke="#325774" stroke-width="2"/>
+        <circle cx="58" cy="134" r="3" fill="#20232b" stroke="none"/><circle cx="105" cy="134" r="3" fill="#20232b" stroke="none"/>
+        <path d="M38 68h86" stroke="#292524" stroke-width="12"/>
+        <circle cx="61" cy="68" r="23" fill="#c9cbd0" stroke="#777b83"/><circle cx="103" cy="68" r="23" fill="#c9cbd0" stroke="#777b83"/>
+        <circle cx="61" cy="68" r="17" fill="white" stroke="#ececec"/><circle cx="103" cy="68" r="17" fill="white" stroke="#ececec"/>
+        <g class="pupils" stroke="none"><circle cx="65" cy="71" r="8" fill="#805332"/><circle cx="99" cy="71" r="8" fill="#805332"/><circle cx="65" cy="71" r="4"/><circle cx="99" cy="71" r="4"/><circle cx="67" cy="68" r="2" fill="white"/><circle cx="101" cy="68" r="2" fill="white"/></g>
+        <path d="M65 103q16 22 32-1Z" fill="#66402b" stroke-width="2"/><path d="M69 105h24l-4 5H73Z" fill="white" stroke="none"/>
+        <path d="m80 142 6 6-6 7-6-7Z" fill="#253a50" stroke="none"/>
+      </g>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 50 50"><path d="M25 0q1 23 25 25-24 2-25 25Q23 27 0 25 23 23 25 0" fill="currentColor"/></symbol>
+  </defs></svg>
+  <div class="reading-progress" aria-hidden="true"><span id="progress"></span></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <main>
+    <header class="hero" id="top">
+      <div class="masthead"><span>Для нашей любимой</span><span class="tiny-heart">♡</span><span>От всей банды</span></div>
+      <div class="hero-title"><p class="handwritten">сегодня всё для тебя</p><h1>Софа<span>,</span><br>тебе <i>16!</i></h1><svg class="title-spark"><use href="#spark"/></svg></div>
+      <div class="hero-collage">
+        <span class="orbit-text">самая-самая ♡</span>
+        <figure class="polaroid hero-photo"><span class="tape"></span><img src="assets/софа.jpg" alt="Наша именинница Софа" fetchpriority="high" width="960" height="1280"><figcaption>главная героиня этого дня</figcaption></figure>
+        <div class="birthday-sticker">sweet<br><strong>sixteen</strong><span>♡</span></div>
+        <svg class="hero-minion character" role="img" aria-label="Миньон пришёл на праздник"><use href="#minion"/></svg>
+        <span class="photo-note handwritten">это ты.<br>и ты прекрасна.</span>
+      </div>
+      <a class="scroll-hint" href="#make-a-wish"><span>Листай, мы кое-что приготовили</span><span class="scroll-arrow">↓</span></a>
+    </header>
+    <section class="wish-section" id="make-a-wish" aria-labelledby="wish-title">
+      <p class="section-note">Сначала — маленькая традиция</p>
+      <h2 id="wish-title">Загадай<br><i>самое заветное.</i></h2>
+      <p class="subcopy">Шестнадцать свечей.<br>И целая жизнь, чтобы всё сбылось.</p>
+      <div class="cake-scene" id="cake-scene">
+        <span class="cake-star star-one">✧</span><span class="cake-star star-two">✦</span>
+        <div class="cake" id="cake" aria-label="Торт с шестнадцатью свечами">
+          <div class="candles" id="candles" aria-hidden="true"></div>
+          <div class="cake-top"></div><div class="cake-body"><div class="icing"></div><span class="cake-writing">Софе 16 ♡</span><div class="cake-cherries">♡ &nbsp; ♡ &nbsp; ♡ &nbsp; ♡ &nbsp; ♡</div></div><div class="cake-plate"></div>
+        </div>
+        <svg class="cake-minion character" aria-hidden="true"><use href="#minion"/></svg>
+      </div>
+      <p class="candle-status" id="candle-status" role="status">Листай — свечи зажгутся одна за другой</p>
+      <button class="button dark" id="wish-button" type="button">Я загадала! <span>✧</span></button>
+      <div class="birthday-message" id="birthday-message"><span class="handwritten">пусть обязательно сбудется</span><h3>С днём рождения,<br>наша Софа!</h3><p>Пусть в твоих шестнадцати будет много громкого смеха, спонтанных приключений и людей, с которыми можно быть собой. Мечтай смелее, влюбляйся в жизнь и знай: мы всегда за тебя.</p><span class="message-sign">Обнимаем. Твоя банда ♡</span></div>
+    </section>
+    <div class="ribbon" aria-hidden="true"><span>Софа, это твой день ♡ &nbsp; Софа, это твой день ♡ &nbsp; Софа, это твой день ♡</span></div>
+    <section class="sacred-section" id="vanya" aria-labelledby="vanya-title">
+      <div class="sacred-heading"><span class="section-note">У этого праздника есть покровитель</span><h2 id="vanya-title">Святой<br><i>Ваня.</i></h2><span class="sacred-seal">тот самый<br><strong>лучший</strong><br>человек</span></div>
+      <p class="subcopy">Парень Софы. Легенда. Без комментариев.</p>
+      <figure class="icon-photo"><span class="icon-spark left">✧</span><img src="assets/Икона.jpg" alt="Главный портрет Вани — шуточная икона на золотом фоне" width="863" height="1152" loading="lazy"><span class="icon-spark right">✧</span><figcaption><span>нимб в комплекте</span><span>♡</span></figcaption></figure>
+      <p class="handwritten gallery-note">ещё три причины, почему он лучший ↴</p>
+      <div class="vanya-gallery">
+        <figure class="polaroid"><img src="assets/парень 1.jpg" alt="Ваня, первый кадр" loading="lazy"><figcaption>красавчик</figcaption></figure>
+        <figure class="polaroid"><img src="assets/парень 2.jpg" alt="Ваня, второй кадр" loading="lazy"><figcaption>легенда</figcaption></figure>
+        <figure class="polaroid"><img src="assets/парень 3.jpg" alt="Ваня, третий кадр" loading="lazy"><figcaption>Софин ♡</figcaption></figure>
+      </div>
+      <button class="button outline" id="bless-button" type="button">Получить праздничное благословение <span>✦</span></button><p class="bless-note" id="bless-note" role="status"></p>
+    </section>
+    <section class="meme-section" aria-labelledby="meme-title">
+      <span class="section-note">Серьёзная часть закончилась</span><h2 id="meme-title">Уровень счастья:<br><i>банана.</i></h2>
+      <div class="meme-collage"><div class="speech speech-first">МЫ, КОГДА УЗНАЛИ,<br>ЧТО СОФЕ УЖЕ 16</div><svg class="party-minion character" role="img" aria-label="Танцующий миньон"><use href="#minion"/></svg><figure class="polaroid sofa-second"><span class="tape"></span><img src="assets/софа 2.jpg" alt="Софа — королева сегодняшнего дня" loading="lazy"><figcaption>когда родилась и уже икона</figcaption></figure><svg class="cool-minion character" role="img" aria-label="Миньон поздравляет Софу"><use href="#minion"/></svg><div class="speech speech-second">Софа, мы тебя<br>очень банана ♡</div><span class="meme-doodle">♡</span></div>
+      <p class="meme-caption">Красота — твоя. Странные шутки — наши.<br>Идеальная команда, считаем.</p>
+    </section>
+    <section class="video-section" aria-labelledby="video-title"><span class="section-note">Тебе тут кое-что передали</span><h2 id="video-title">Лучше один раз<br><i>услышать.</i></h2><p class="subcopy">Два маленьких видео. Много любви.<br>Нажми на воспроизведение — они со звуком.</p>
+      <article class="video-card"><div class="video-frame"><video id="video-one" controls playsinline preload="metadata" aria-label="Первое видеопоздравление Софе"><source src="videos/tiktok_fb_8b40ca41.mp4" type="video/mp4">Твой браузер не поддерживает видео. <a href="videos/tiktok_fb_8b40ca41.mp4">Открыть поздравление</a></video><button class="video-play" type="button" data-video="video-one" aria-label="Смотреть первое поздравление со звуком"><span class="play-circle">▶</span><span>Включить поздравление<br><small>со звуком ♡</small></span></button></div><div class="video-caption"><span>Тебе, с любовью</span><span>01 / 02</span></div></article>
+      <article class="video-card second-video"><div class="video-frame"><video id="video-two" controls playsinline preload="metadata" aria-label="Второе видеопоздравление Софе"><source src="videos/tiktok_fb_ac60c6fc.mp4" type="video/mp4">Твой браузер не поддерживает видео. <a href="videos/tiktok_fb_ac60c6fc.mp4">Открыть поздравление</a></video><button class="video-play" type="button" data-video="video-two" aria-label="Смотреть второе поздравление со звуком"><span class="play-circle">▶</span><span>И ещё кое-что<br><small>обязательно посмотри</small></span></button></div><div class="video-caption"><span>Обнимаем через экран</span><span>02 / 02</span></div></article>
+    </section>
+    <footer><span class="handwritten">и самое главное</span><h2>Ты у нас<br><i>такая одна.</i></h2><p>Пусть этот год будет таким же<br>классным, как ты сама.</p><button class="button dark" id="final-confetti" type="button">Ещё немного праздника <span>♡</span></button><div class="footer-sign"><span>С любовью, твои люди</span><span>Софе 16 ♡</span></div><a href="#top" class="back-top">Пережить всё заново ↑</a></footer>
+  </main>
+</body>
+</html>
